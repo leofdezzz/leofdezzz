@@ -2,6 +2,8 @@
 
 **Desarrollo full-stack · Software local-first y sistemas embebidos** · Algeciras, España
 
+**[leo.leocodes.dev](https://leo.leocodes.dev)**: mis proyectos, con su código y simulaciones para probarlos.
+
 [English](README.md) | **Español**
 
 Creo herramientas que funcionan en tu propio hardware, desde aplicaciones de terminal y pipelines de IA hasta firmware para ESP32 con interfaz web en vivo.
